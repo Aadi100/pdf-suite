@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merge PDF and Edit PDF Online Free, No Upload | Radixyn</title>
+  <meta name="description" content="Merge PDF files free in your browser, then split, reorder, redact, sign, fill forms or add page numbers. Your files stay on your device and are never uploaded.">
+  <link rel="canonical" href="https://pdf.radixyn.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f5f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Radixyn">
+  <meta property="og:title" content="Merge PDF and Edit PDF Online Free, No Upload">
+  <meta property="og:description" content="Merge PDF files free in your browser, then split, reorder, redact, sign, fill forms or add page numbers. Your files stay on your device and are never uploaded.">
+  <meta property="og:url" content="https://pdf.radixyn.com/">
+  <meta property="og:image" content="https://pdf.radixyn.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Radixyn PDF Tools: merge, split, redact, sign and fill PDFs in your browser">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Merge PDF and Edit PDF Online Free, No Upload">
+  <meta name="twitter:description" content="Merge PDF files free in your browser, then split, reorder, redact, sign, fill forms or add page numbers. Your files stay on your device and are never uploaded.">
+  <meta name="twitter:image" content="https://pdf.radixyn.com/og-image.png">
+  <meta name="twitter:image:alt" content="Radixyn PDF Tools: merge, split, redact, sign and fill PDFs in your browser">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdn.jsdelivr.net; connect-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: blob:; style-src 'self'; font-src 'self' data: https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'self'; media-src 'none'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Radixyn">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/ibm-plex-sans-400.woff2">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://radixyn.com/#org",
+        "name": "Radixyn",
+        "url": "https://radixyn.com",
+        "logo": "https://pdf.radixyn.com/apple-touch-icon.png"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://pdf.radixyn.com/#app",
+        "name": "PDF Tools",
+        "url": "https://pdf.radixyn.com/",
+        "description": "Free PDF tools that run in your browser: merge, organize, split, redact, sign, fill forms, and add text, page numbers or a watermark. Files are not uploaded.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (web browser)",
+        "browserRequirements": "Requires JavaScript and a current browser (Chrome, Edge, Firefox or Safari).",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "Merge several PDFs into one file in any order",
+          "Reorder, rotate, delete, insert and extract pages",
+          "Split a PDF by page ranges or every N pages into a ZIP",
+          "Redact by drawing boxes or searching text; redacted pages are rasterized so covered text is removed",
+          "Add a drawn, typed or uploaded signature image with an optional date",
+          "Fill AcroForm fields and optionally flatten them",
+          "Add text boxes, page numbers and a text watermark",
+          "Files are processed in the browser and never uploaded"
+        ],
+        "image": "https://pdf.radixyn.com/og-image.png",
+        "publisher": { "@id": "https://radixyn.com/#org" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pdf.radixyn.com/#website",
+        "url": "https://pdf.radixyn.com/",
+        "name": "PDF Tools by Radixyn",
+        "publisher": { "@id": "https://radixyn.com/#org" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="css/radixyn.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" integrity="sha384-+mbV2IY1Zk/X1p/nWllGySJSUN8uMs+gUAN10Or95UBH0fpj6GfKgPmgC5EXieXG" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="rx-header app-header">
+    <div class="rx-brand">
+      <span class="rx-brand-company">Radixyn</span><span class="rx-brand-sep" aria-hidden="true">/</span><span class="rx-brand-app">PDF Tools</span>
+    </div>
+    <div class="rx-header-actions">
+      <button type="button" id="theme-toggle" class="rx-btn rx-btn-ghost icon-only" aria-pressed="false" aria-label="Switch to dark theme" title="Theme">
+        <svg class="ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11a5.5 5.5 0 0 0 0-11z" class="fill"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="shell">
+  <nav class="toolnav" aria-label="PDF tools">
+    <div class="toolnav-inner">
+    <div role="tablist" id="tablist" aria-label="Tools" aria-orientation="vertical">
+      <button role="tab" id="tab-merge" aria-controls="panel-merge" aria-selected="true">Merge</button>
+      <button role="tab" id="tab-organize" aria-controls="panel-organize" aria-selected="false" tabindex="-1">Organize</button>
+      <button role="tab" id="tab-split" aria-controls="panel-split" aria-selected="false" tabindex="-1">Split</button>
+      <button role="tab" id="tab-redact" aria-controls="panel-redact" aria-selected="false" tabindex="-1">Redact</button>
+      <button role="tab" id="tab-sign" aria-controls="panel-sign" aria-selected="false" tabindex="-1">Sign</button>
+      <button role="tab" id="tab-forms" aria-controls="panel-forms" aria-selected="false" tabindex="-1">Fill form</button>
+      <button role="tab" id="tab-stamp" aria-controls="panel-stamp" aria-selected="false" tabindex="-1">Stamp</button>
+    </div>
+    <p class="toolnav-note">Files are processed in this browser tab and never uploaded.</p>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="progress" class="progress" hidden>
+      <progress id="progress-bar" max="1" value="0" aria-label="Processing progress"></progress>
+      <span id="progress-text" class="progress-text"></span>
+    </div>
+
+    <!-- ============ MERGE ============ -->
+    <section role="tabpanel" id="panel-merge" aria-labelledby="tab-merge" class="panel">
+      <div class="panel-head">
+        <h2>Merge PDFs</h2>
+        <p>Add two or more PDFs, put them in order (drag, or use the arrow buttons), then merge them into one file.</p>
+      </div>
+      <div class="dropzone" data-input="merge-input">
+        <input type="file" id="merge-input" accept="application/pdf,.pdf" multiple class="visually-hidden">
+        <label for="merge-input" class="dropzone-label"><strong>Choose PDFs</strong> or drop them here</label>
+      </div>
+      <ol id="merge-list" class="file-list" aria-label="Files to merge, in order"></ol>
+      <div class="actions">
+        <label class="field inline">Output name <input type="text" id="merge-name" value="merged.pdf" maxlength="120" autocomplete="off"></label>
+        <button type="button" class="btn btn-primary" id="merge-run" disabled>Merge &amp; download</button>
+        <button type="button" class="btn" id="merge-clear" disabled>Clear list</button>
+      </div>
+    </section>
+
+    <!-- ============ ORGANIZE ============ -->
+    <section role="tabpanel" id="panel-organize" aria-labelledby="tab-organize" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Organize pages</h2>
+        <p>Drag thumbnails to reorder. Select pages (click or Space) to rotate, delete, or extract them. Keyboard: focus a page and press Alt+Left / Alt+Right to move it.</p>
+      </div>
+      <div class="dropzone" data-input="org-input">
+        <input type="file" id="org-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="org-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <div class="toolbar" id="org-toolbar" hidden>
+        <span id="org-info" class="muted"></span>
+        <button type="button" class="btn btn-sm" id="org-select-all">Select all</button>
+        <button type="button" class="btn btn-sm" id="org-select-none">Clear selection</button>
+        <button type="button" class="btn btn-sm touch-only" id="org-move-prev" aria-label="Move selected pages one place earlier">Move earlier</button>
+        <button type="button" class="btn btn-sm touch-only" id="org-move-next" aria-label="Move selected pages one place later">Move later</button>
+        <button type="button" class="btn btn-sm" id="org-rot-left" aria-label="Rotate selected pages left">Rotate left</button>
+        <button type="button" class="btn btn-sm" id="org-rot-right" aria-label="Rotate selected pages right">Rotate right</button>
+        <button type="button" class="btn btn-sm" id="org-delete">Delete selected</button>
+        <button type="button" class="btn btn-sm" id="org-blank">Insert blank page</button>
+        <button type="button" class="btn btn-sm" id="org-reset">Reset</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-sm" id="org-extract">Extract selected</button>
+        <button type="button" class="btn btn-sm btn-primary" id="org-save">Save PDF</button>
+      </div>
+      <ul id="org-grid" class="thumb-grid" aria-label="Pages"></ul>
+    </section>
+
+    <!-- ============ SPLIT ============ -->
+    <section role="tabpanel" id="panel-split" aria-labelledby="tab-split" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Split a PDF</h2>
+        <p>Split by page ranges or into chunks of N pages. Every part is saved as its own PDF inside a ZIP file.</p>
+      </div>
+      <div class="dropzone" data-input="split-input">
+        <input type="file" id="split-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="split-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <form id="split-form" class="card stack" hidden novalidate>
+        <p id="split-info" class="muted"></p>
+        <fieldset class="radio-row">
+          <legend>Split mode</legend>
+          <label><input type="radio" name="split-mode" value="ranges" checked> By ranges</label>
+          <label><input type="radio" name="split-mode" value="every"> Every N pages</label>
+        </fieldset>
+        <div class="field" id="split-ranges-field">
+          <label for="split-ranges">Ranges</label>
+          <input type="text" id="split-ranges" placeholder="1-3,5,8-" autocomplete="off" aria-describedby="split-ranges-help split-ranges-error" spellcheck="false">
+          <small id="split-ranges-help" class="help">Comma-separated. <code>1-3</code> pages 1 to 3, <code>5</code> one page, <code>8-</code> page 8 to the end. Each range becomes one file.</small>
+          <small id="split-ranges-error" class="error" aria-live="polite"></small>
+        </div>
+        <div class="field" id="split-every-field" hidden>
+          <label for="split-every">Pages per file</label>
+          <input type="number" id="split-every" min="1" value="1" inputmode="numeric">
+        </div>
+        <div id="split-preview" class="chips" aria-live="polite"></div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary" id="split-run">Split &amp; download ZIP</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============ REDACT ============ -->
+    <section role="tabpanel" id="panel-redact" aria-labelledby="tab-redact" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Redact permanently</h2>
+        <p>Draw boxes over what you want removed, or search for text to mark every match.</p>
+      </div>
+      <details class="callout" open>
+        <summary>Why redacted pages are converted to images</summary>
+        <p>A black rectangle drawn on top of a PDF only <em>hides</em> the text: the original characters stay in the file and can be copied, searched, or extracted. To remove them, every page that has a redaction is rendered to an image at the resolution you choose, the black boxes are painted onto that image, and the page is replaced by the image. The hidden text, fonts, and vector content of those pages are gone from the output.</p>
+        <p>Pages without redactions are copied unchanged, so their text stays selectable. Redacted pages lose text selection and search, and may grow in size at high DPI. Document metadata (title, author, subject, keywords, creator, producer, XMP) is removed as well, and annotations, attachments, and form fields are not carried over.</p>
+      </details>
+      <div class="dropzone" data-input="redact-input">
+        <input type="file" id="redact-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="redact-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <div id="redact-work" class="workspace" hidden>
+        <aside class="side stack">
+          <div class="card stack">
+            <h3>Mark areas</h3>
+            <p class="help">Drag on the page to draw a box. Drag a box to move it, use its corner to resize, or remove it with &times;.</p>
+            <form id="redact-search-form" class="stack" novalidate>
+              <label for="redact-search">Find text to redact</label>
+              <div class="input-row">
+                <input type="search" id="redact-search" autocomplete="off" spellcheck="false" placeholder="e.g. a name or account number">
+                <button type="submit" class="btn">Mark all</button>
+              </div>
+              <label class="check"><input type="checkbox" id="redact-case"> Match case</label>
+            </form>
+            <p id="redact-count" class="muted" aria-live="polite">0 areas marked</p>
+            <div class="input-row">
+              <button type="button" class="btn btn-sm" id="redact-clear-page">Clear this page</button>
+              <button type="button" class="btn btn-sm" id="redact-clear-all">Clear all</button>
+            </div>
+          </div>
+          <div class="card stack">
+            <h3>Output</h3>
+            <label class="field">Resolution for redacted pages
+              <select id="redact-dpi">
+                <option value="100">100 DPI (small)</option>
+                <option value="150" selected>150 DPI (balanced)</option>
+                <option value="200">200 DPI (sharp)</option>
+                <option value="300">300 DPI (print)</option>
+              </select>
+            </label>
+            <label class="field">Image format
+              <select id="redact-format">
+                <option value="png">PNG (lossless)</option>
+                <option value="jpeg" selected>JPEG (smaller)</option>
+              </select>
+            </label>
+            <button type="button" class="btn btn-primary" id="redact-run">Apply redactions &amp; download</button>
+            <hr>
+            <p class="help">Removes the document properties (title, author and so on) and leaves the pages as they are.</p>
+            <button type="button" class="btn" id="redact-strip">Strip metadata only</button>
+          </div>
+        </aside>
+        <div class="viewer">
+          <div class="pager" id="redact-pager"></div>
+          <div class="stage-host" id="redact-stage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIGN ============ -->
+    <section role="tabpanel" id="panel-sign" aria-labelledby="tab-sign" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Sign</h2>
+        <p>Create a signature, place it on any page, then drag and resize it. Signatures are drawn into the page content as an image. This does not add a cryptographic digital signature.</p>
+      </div>
+      <div class="dropzone" data-input="sign-input">
+        <input type="file" id="sign-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="sign-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <div id="sign-work" class="workspace" hidden>
+        <aside class="side stack">
+          <div class="card stack">
+            <h3>Your signature</h3>
+            <div role="tablist" class="subtabs" aria-label="Signature source" id="sig-tabs">
+              <button role="tab" id="sigtab-draw" aria-controls="sigpanel-draw" aria-selected="true">Draw</button>
+              <button role="tab" id="sigtab-type" aria-controls="sigpanel-type" aria-selected="false" tabindex="-1">Type</button>
+              <button role="tab" id="sigtab-upload" aria-controls="sigpanel-upload" aria-selected="false" tabindex="-1">Upload</button>
+            </div>
+            <div role="tabpanel" id="sigpanel-draw" aria-labelledby="sigtab-draw" class="stack">
+              <canvas id="sig-pad" class="sig-pad" width="600" height="220" aria-label="Signature drawing pad. Draw with a mouse, pen, or finger."></canvas>
+              <div class="input-row">
+                <label class="field inline">Ink <input type="color" id="sig-ink" value="#1a2b6d"></label>
+                <label class="field inline">Width <input type="range" id="sig-width" min="1" max="8" value="3"></label>
+                <button type="button" class="btn btn-sm" id="sig-clear">Clear</button>
+              </div>
+            </div>
+            <div role="tabpanel" id="sigpanel-type" aria-labelledby="sigtab-type" class="stack" hidden>
+              <label class="field">Name <input type="text" id="sig-text" maxlength="60" autocomplete="name"></label>
+              <fieldset class="font-picker" id="sig-fonts">
+                <legend>Style</legend>
+              </fieldset>
+              <label class="field inline">Ink <input type="color" id="sig-type-ink" value="#1a2b6d"></label>
+            </div>
+            <div role="tabpanel" id="sigpanel-upload" aria-labelledby="sigtab-upload" class="stack" hidden>
+              <label class="field">Signature image (PNG or JPEG, max 5 MB)
+                <input type="file" id="sig-upload" accept="image/png,image/jpeg">
+              </label>
+              <label class="check"><input type="checkbox" id="sig-knockout" checked> Make white background transparent</label>
+              <canvas id="sig-upload-preview" class="sig-pad" width="600" height="220" aria-label="Uploaded signature preview"></canvas>
+            </div>
+            <label class="check"><input type="checkbox" id="sig-date" checked> Add date stamp under the signature</label>
+            <label class="field">Date format
+              <select id="sig-date-format">
+                <option value="iso">2026-12-07</option>
+                <option value="long">7 December 2026</option>
+                <option value="us">12/07/2026</option>
+                <option value="eu">07/12/2026</option>
+              </select>
+            </label>
+            <button type="button" class="btn" id="sig-place">Place on current page</button>
+          </div>
+          <div class="card stack">
+            <p id="sig-count" class="muted" aria-live="polite">No signatures placed</p>
+            <button type="button" class="btn btn-primary" id="sig-run" disabled>Save signed PDF</button>
+          </div>
+        </aside>
+        <div class="viewer">
+          <div class="pager" id="sign-pager"></div>
+          <div class="stage-host" id="sign-stage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMS ============ -->
+    <section role="tabpanel" id="panel-forms" aria-labelledby="tab-forms" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Fill PDF forms</h2>
+        <p>Fillable (AcroForm) fields in the PDF are listed below. Flattening writes the answers into the page so they can no longer be edited.</p>
+      </div>
+      <div class="dropzone" data-input="forms-input">
+        <input type="file" id="forms-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="forms-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <form id="forms-form" class="card stack" hidden novalidate>
+        <p id="forms-info" class="muted"></p>
+        <div id="forms-fields" class="form-grid"></div>
+        <div class="actions">
+          <label class="check"><input type="checkbox" id="forms-flatten"> Flatten (make fields read-only text)</label>
+          <button type="submit" class="btn btn-primary">Save filled PDF</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============ STAMP ============ -->
+    <section role="tabpanel" id="panel-stamp" aria-labelledby="tab-stamp" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Text, page numbers &amp; watermark</h2>
+        <p>Add text boxes anywhere, number the pages, and stamp a watermark. All of it is applied when you save.</p>
+      </div>
+      <div class="dropzone" data-input="stamp-input">
+        <input type="file" id="stamp-input" accept="application/pdf,.pdf" class="visually-hidden">
+        <label for="stamp-input" class="dropzone-label"><strong>Choose a PDF</strong> or drop it here</label>
+      </div>
+      <div id="stamp-work" class="workspace" hidden>
+        <aside class="side stack">
+          <details class="card" open>
+            <summary><h3>Text</h3></summary>
+            <div class="stack">
+              <label class="field">Text <textarea id="note-text" rows="2" maxlength="500">Approved</textarea></label>
+              <div class="input-row">
+                <label class="field inline">Size <input type="number" id="note-size" min="6" max="96" value="14"></label>
+                <label class="field inline">Color <input type="color" id="note-color" value="#c0392b"></label>
+              </div>
+              <button type="button" class="btn" id="note-add">Add to current page</button>
+              <p class="help">Then drag the text where you want it. Uses Helvetica, which supports Latin characters (WinAnsi).</p>
+            </div>
+          </details>
+          <details class="card" open>
+            <summary><h3>Page numbers</h3></summary>
+            <div class="stack">
+              <label class="check"><input type="checkbox" id="pn-on"> Add page numbers</label>
+              <label class="field">Position
+                <select id="pn-pos">
+                  <option value="bc" selected>Bottom center</option><option value="br">Bottom right</option><option value="bl">Bottom left</option>
+                  <option value="tc">Top center</option><option value="tr">Top right</option><option value="tl">Top left</option>
+                </select>
+              </label>
+              <label class="field">Format
+                <select id="pn-format">
+                  <option value="{n}">1</option>
+                  <option value="Page {n}">Page 1</option>
+                  <option value="Page {n} of {total}" selected>Page 1 of 10</option>
+                  <option value="{n} / {total}">1 / 10</option>
+                  <option value="- {n} -">- 1 -</option>
+                </select>
+              </label>
+              <div class="input-row">
+                <label class="field inline">Start at <input type="number" id="pn-start" min="0" max="99999" value="1"></label>
+                <label class="field inline">Size <input type="number" id="pn-size" min="6" max="48" value="10"></label>
+                <label class="field inline">Margin <input type="number" id="pn-margin" min="0" max="200" value="24"></label>
+              </div>
+              <label class="check"><input type="checkbox" id="pn-skip-first"> Skip the first page</label>
+            </div>
+          </details>
+          <details class="card" open>
+            <summary><h3>Watermark</h3></summary>
+            <div class="stack">
+              <label class="check"><input type="checkbox" id="wm-on"> Add watermark</label>
+              <label class="field">Text <input type="text" id="wm-text" value="CONFIDENTIAL" maxlength="80"></label>
+              <div class="input-row">
+                <label class="field inline">Size <input type="number" id="wm-size" min="8" max="200" value="60"></label>
+                <label class="field inline">Angle <input type="number" id="wm-angle" min="-90" max="90" value="45"></label>
+                <label class="field inline">Color <input type="color" id="wm-color" value="#888888"></label>
+              </div>
+              <label class="field">Opacity <input type="range" id="wm-opacity" min="0.05" max="1" step="0.05" value="0.25"></label>
+              <label class="check"><input type="checkbox" id="wm-tile"> Tile across the page</label>
+            </div>
+          </details>
+          <button type="button" class="btn btn-primary" id="stamp-run">Apply &amp; download</button>
+        </aside>
+        <div class="viewer">
+          <div class="pager" id="stamp-pager"></div>
+          <div class="stage-host" id="stamp-stage"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <section class="seo-about" aria-labelledby="about-title">
+    <div class="seo-about-inner">
+      <h1 id="about-title">Merge PDF files and edit PDFs online, free</h1>
+      <p class="seo-lede">PDF Tools is a set of seven free PDF tools: merge, organize, split, redact, sign, fill forms, and stamp text, page numbers or a watermark. They run in your browser tab. Your files are not uploaded to a server, and there is no account to create.</p>
+
+      <h2>How to merge PDF files</h2>
+      <ol>
+        <li>Open the Merge tool (it is selected when the page loads) and choose two or more PDFs, or drop them on the box.</li>
+        <li>Put the files in order by dragging them, with the arrow buttons, or with the keyboard: focus the grip, then press Up or Down.</li>
+        <li>Change the output name if you want something other than <code>merged.pdf</code>.</li>
+        <li>Select <strong>Merge &amp; download</strong>. The combined PDF goes to your downloads folder.</li>
+      </ol>
+
+      <h2>What each tool does</h2>
+      <h3>Merge</h3>
+      <p>Combines PDFs into one file in the order you set. Each file can be up to 150 MB, and a merge can total 400 MB.</p>
+      <h3>Organize pages</h3>
+      <p>Shows every page as a thumbnail. Drag pages to reorder them, rotate or delete them, insert blank pages, or extract the selected pages to a new PDF.</p>
+      <h3>Split</h3>
+      <p>Splits by page ranges such as <code>1-3,5,8-</code>, or into parts of N pages each. Every part is saved as its own PDF inside one ZIP file.</p>
+      <h3>Redact</h3>
+      <p>Draw boxes over content, or search for a name or number and mark every match. When you apply the redactions, each page that has one is rendered to an image at 100 to 300 DPI, the black boxes are painted onto that image, and the image replaces the page. The covered text is removed from the file instead of sitting under a black rectangle. Redacted pages lose selectable text. Pages without redactions are copied unchanged, and the document metadata (title, author and so on) is removed.</p>
+      <h3>Sign</h3>
+      <p>Draw, type or upload a signature (PNG or JPEG, up to 5 MB), place it on any page, resize it, and add a date if you want one. The signature is an image drawn into the page. It is a visual signature, not a cryptographic digital signature backed by a certificate.</p>
+      <h3>Fill PDF forms</h3>
+      <p>Lists the fillable (AcroForm) fields in the PDF: text boxes, checkboxes, radio buttons, dropdowns and list boxes. Fill them in and save. Tick <strong>Flatten</strong> to write the answers into the page so they can no longer be edited.</p>
+      <h3>Stamp: text, page numbers and watermark</h3>
+      <p>Adds text boxes anywhere on a page, page numbers (6 positions, 5 formats, a custom start number, and an option to skip the first page), and a text watermark with your choice of size, angle, color and opacity.</p>
+
+      <h2>Privacy</h2>
+      <p>PDFs are opened with the browser's File API and processed in memory on your device. Nothing you open is sent to Radixyn or anyone else. The page loads three open-source libraries, pdf-lib, pdf.js and JSZip, from the jsDelivr CDN at pinned versions, and pdf.js may fetch font data from the same CDN for some PDFs. None of those requests carry your documents. The only thing the page stores is your light or dark theme choice.</p>
+
+      <h2>Limits</h2>
+      <ul>
+        <li>150 MB per PDF and 400 MB across one merge.</li>
+        <li>Encrypted or password-protected PDFs are rejected. The tool does not unlock them.</li>
+        <li>Redacted pages become images, so their text cannot be selected or searched, and the file can grow at high DPI.</li>
+        <li>Text search finds matches within one run of text. A phrase that wraps onto a new line may need a box drawn by hand, and scanned PDFs have no text to search.</li>
+        <li>Added text, page numbers, watermarks and date stamps use Helvetica, which covers Latin characters. Other characters are replaced with a question mark.</li>
+        <li>XFA (dynamic) forms are not supported.</li>
+        <li>The first visit needs an internet connection to load the libraries.</li>
+      </ul>
+
+      <h2>Questions</h2>
+      <h3>Are my PDF files uploaded?</h3>
+      <p>No. Every tool reads and writes the file inside the browser tab. You can check this yourself: open your browser's developer tools, watch the Network tab while you merge a file, and you will see no request carrying it.</p>
+      <h3>Is it free?</h3>
+      <p>Yes. All seven tools are free, with no sign-up, no daily limit, and no watermark added to your files.</p>
+      <h3>Can I edit the existing text in a PDF?</h3>
+      <p>No. You can add text boxes, page numbers, a watermark and signatures, and you can fill form fields, but the text already on the page stays as it is.</p>
+      <h3>Is the redaction safe for confidential documents?</h3>
+      <p>On redacted pages, the covered content is gone, because the page is replaced by an image with the boxes painted in. Search matches are placed using the text layout, so open the output and check every box before you share the file.</p>
+      <h3>Is the PDF signature legally binding?</h3>
+      <p>The tool places an image of your signature on the page, much like signing a printout and scanning it. It does not add a certificate-based digital signature. Whether an image signature is enough depends on the document and the law where you are.</p>
+      <h3>Does it work on a phone?</h3>
+      <p>Yes, in current mobile browsers. The signature pad accepts a finger or stylus. Large files take longer on a phone than on a computer.</p>
+
+      <h2>More free tools from Radixyn</h2>
+      <ul class="seo-tools">
+        <li><a href="https://subtitles.radixyn.com/">Subtitle Generator</a>: turn audio and video into SRT or VTT subtitles, with Whisper running in your browser.</li>
+        <li><a href="https://background.radixyn.com/">Background Remover</a>: remove backgrounds from many images at once and download transparent PNGs.</li>
+        <li><a href="https://record.radixyn.com/">Screen Recorder</a>: record your screen and webcam, add zooms in the editor, export MP4 or WebM.</li>
+        <li><a href="https://extract.radixyn.com/">Document Extractor</a>: pull fields and line items from invoices, receipts and bank statements into Excel, CSV or JSON.</li>
+        <li><a href="https://sql.radixyn.com/">Schema to SQL</a>: paste a database schema, see an ER diagram, and turn plain-English questions into SQL.</li>
+        <li><a href="https://repodocs.radixyn.com/">Repo Doc Generator</a>: get a README, API docs and an architecture diagram from a public GitHub repo.</li>
+        <li><a href="https://webhooks.radixyn.com/">Webhook Debugger</a>: capture webhooks, check Stripe and GitHub signatures, replay requests and send mock events.</li>
+        <li><a href="https://invoice.radixyn.com/">Invoice Generator</a>: make invoices, quotes and receipts and download them as PDF.</li>
+        <li><a href="https://policies.radixyn.com/">Policy Generator</a>: draft a privacy policy, terms of service, refund and cookie policy from a questionnaire.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="rx-footer app-footer">
+    <p>Files are processed in this browser and are not uploaded. Up to 150 MB per file. Built with the open-source <a href="https://pdf-lib.js.org/" rel="noopener noreferrer">pdf-lib</a>, <a href="https://mozilla.github.io/pdf.js/" rel="noopener noreferrer">pdf.js</a> and <a href="https://stuk.github.io/jszip/" rel="noopener noreferrer">JSZip</a>.</p>
+    <p class="owner-line"><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a> &middot; &copy; 2026 Radixyn. All rights reserved.</p>
+  </footer>
+</body>
+</html>

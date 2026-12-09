@@ -1,0 +1,16 @@
+{
+  "name": "pdf-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In-browser PDF tools: merge, organize, split, redact, sign, fill forms, page numbers and watermarks.",
+  "author": "Radixyn",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "serve": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
